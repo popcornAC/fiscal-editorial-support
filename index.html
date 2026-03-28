@@ -1,0 +1,174 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Fiscal Editorial Account Deletion</title>
+    <style>
+      :root {
+        color-scheme: light;
+        --bg: #f4f7f7;
+        --surface: #ffffff;
+        --surface-soft: #eef4f4;
+        --text: #182021;
+        --muted: #4a595a;
+        --line: #d5dfdf;
+        --brand: #00535b;
+        --brand-soft: #dff5f7;
+        --danger: #8f1717;
+      }
+
+      * {
+        box-sizing: border-box;
+      }
+
+      body {
+        margin: 0;
+        font-family: ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+        background:
+          radial-gradient(circle at top right, rgba(0, 83, 91, 0.08), transparent 32%),
+          linear-gradient(180deg, #f9fbfb 0%, var(--bg) 100%);
+        color: var(--text);
+      }
+
+      main {
+        max-width: 760px;
+        margin: 0 auto;
+        padding: 48px 20px 72px;
+      }
+
+      .hero {
+        background: linear-gradient(145deg, #0a5f67 0%, #00454b 100%);
+        color: #fff;
+        border-radius: 28px;
+        padding: 32px;
+        box-shadow: 0 18px 40px rgba(0, 53, 58, 0.18);
+      }
+
+      .eyebrow {
+        margin: 0 0 10px;
+        font-size: 12px;
+        font-weight: 800;
+        letter-spacing: 0.12em;
+        text-transform: uppercase;
+        opacity: 0.78;
+      }
+
+      h1 {
+        margin: 0;
+        font-size: clamp(2rem, 4vw, 3rem);
+        line-height: 1.05;
+      }
+
+      .hero p {
+        margin: 14px 0 0;
+        max-width: 52ch;
+        color: rgba(255, 255, 255, 0.88);
+        line-height: 1.6;
+      }
+
+      .section {
+        background: var(--surface);
+        border: 1px solid var(--line);
+        border-radius: 24px;
+        padding: 26px 24px;
+        margin-top: 20px;
+      }
+
+      h2 {
+        margin: 0 0 12px;
+        font-size: 1.15rem;
+      }
+
+      p {
+        margin: 0;
+        color: var(--muted);
+        line-height: 1.65;
+      }
+
+      ol, ul {
+        margin: 14px 0 0;
+        padding-left: 20px;
+        color: var(--muted);
+        line-height: 1.7;
+      }
+
+      li + li {
+        margin-top: 6px;
+      }
+
+      .path {
+        display: inline-block;
+        margin-top: 14px;
+        padding: 10px 14px;
+        border-radius: 999px;
+        background: var(--brand-soft);
+        color: var(--brand);
+        font-weight: 700;
+      }
+
+      .notice {
+        border-left: 4px solid var(--danger);
+        background: #fff6f5;
+      }
+
+      a {
+        color: var(--brand);
+        font-weight: 700;
+      }
+
+      footer {
+        margin-top: 24px;
+        color: var(--muted);
+        font-size: 0.95rem;
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <section class="hero">
+        <p class="eyebrow">Fiscal Editorial</p>
+        <h1>Account deletion</h1>
+        <p>
+          Fiscal Editorial lets users request deletion of their account directly inside the app.
+          If you cannot access the app, you can contact support by email for help.
+        </p>
+      </section>
+
+      <section class="section">
+        <h2>How to delete your account in the app</h2>
+        <p>Open the app and go to the account screen, then use the built-in delete action.</p>
+        <div class="path">Account &gt; Delete account</div>
+      </section>
+
+      <section class="section">
+        <h2>What happens when you delete your account</h2>
+        <ul>
+          <li>Your login access is removed.</li>
+          <li>Your push tokens, notifications, and certain self-scoped account data are deleted or detached.</li>
+          <li>Shared expense and settlement history may be retained where needed to preserve group records for other members.</li>
+          <li>Where shared historical records are retained, your identity is anonymized rather than fully removed from the collaborative ledger.</li>
+        </ul>
+      </section>
+
+      <section class="section">
+        <h2>Need help with deletion?</h2>
+        <p>
+          If you cannot access the app and need help with account deletion, contact:
+          <a href="mailto:popcornac370@gmail.com">popcornac370@gmail.com</a>
+        </p>
+      </section>
+
+      <section class="section notice">
+        <h2>Related privacy information</h2>
+        <p>
+          Fiscal Editorial also offers an in-app JSON export for server-held account data and the shared ledger context visible to you at the time of export.
+        </p>
+      </section>
+
+      <footer>
+        After enabling GitHub Pages from the <code>docs/</code> folder on your default branch, this page can be used as your public account deletion URL.
+      </footer>
+    </main>
+  </body>
+</html>
